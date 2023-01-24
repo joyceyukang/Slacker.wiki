@@ -18,7 +18,7 @@
 
 ### Demo User
 
-* As an unregistered and unauthorized user, I would like an easy to find and clear button on the landing page to allow me to visit the site as a demo-user without signing up or logging in.
+* As an unregistered and unauthorized user, I would like an easy-to-find and clear button on the landing page to allow me to visit the site as a demo-user without signing up or logging in.
   * I can click on a Demo User button to log me in and allow me access as a normal user so that I can easily test the site's features and functionality without needing to sign up or enter credentials.
 
 ### Log Out
@@ -26,3 +26,36 @@
 * As a logged in user, I want to log out via an easy to find and intuitive log out button on the navigation bar.
   * While on any page of the site:
     * I can log out of my account and be redirected to a page displaying the landing page.
+
+## Channels
+
+### Create Channels
+
+* As a logged in user, I want to be able to create Channels.
+  * While on the create Channel modal:
+    * I can customize the name of the channel and create it for others to join.
+
+### Viewing Channels
+
+* As a logged in user, I want to be able to view different channels.
+  * While on the landing page after logging in:
+    * The user will be able to see a list of different channels on the left
+      * The user will be able to see the messages by clicking on that channel
+    * There will be a list of different channels, that the user or others have made, that the user can view and join.
+
+### Updating Channels
+
+* As a logged in user and as the owner of the channel, I will be able to update the name of the channel.
+  * While on the landing page:
+    * The owner of the channel will be able to see an edit icon next to the name after clicking on the channel.
+
+### Deleting Channels
+
+* As a logged in user and as the owner of the channel, I will be able to delete the channel, along with all the messages in that channel.
+  * While on the landing page:
+    * The owner of the channel will be able to see an edit icon next to the name after clicking on the channel. 
+
+
+
+
+
