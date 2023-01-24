@@ -31,59 +31,58 @@
 
 ### Create Channels
 
-* As a logged in user, I want to be able to create a Channel.
-  * While on the create Channel modal:
+* As a logged in user, I will be able to create a Channel.
+  * While on the channel page and on the create Channel modal:
     * I can customize the name of the channel and create it for others to join.
     * I can message anyone else that joined that channel and they can respond to me.
 
 ### Viewing Channels
 
-* As a logged in user, I want to be able to view different channels.
-  * While on the landing page after logging in:
+* As a logged in user, I will be able to view different channels that I joined.
+  * While on the channels page after logging in:
     * The user will be able to see a list of different channels on the left
       * The user will be able to see the messages by clicking on that channel
-    * There will be a list of different channels, that the user or others have made, that the user can view and join.
+    * There will be a browse button that the user can click and will open up a page to see all the channels the user can join.
 
 ### Updating Channels
 
-* As a logged in user and as the owner of the channel, I will be able to update the name of the channel and my own messages.
-  * While on the landing page:
-    * The user/owner of the channel will be able to see an edit icon next to the name after clicking into the channel and next to the messages they sent.
-
-* As a logged in user but not the owner, I will be able to update previously sent messages. 
+* As a logged in user and as the owner of the channel, I will be able to update the name of the channel.
+  * While on the channels page with the channels on the left bar:
+    * The user/owner of the channel will be able to see an edit icon next to the title in the left bar.
 
 ### Deleting Channels
 
-* As a logged in user and as the owner of the channel, I will be able to delete the channel, along with all the messages in that channel.
-  * While on the landing page:
-    * The owner of the channel will be able to see a delete icon next to the name after clicking into the channel. 
+* As a logged in user and as the owner of the channel, I will be able to delete the channel.
+  * While on the channels page with the channels on the left bar:
+    * The owner of the channel will be able to see a delete icon next to the title and will confirm if they want to delete the channel through a modal. 
 
 ## Messages
 
 ### Create Messages
 
-* As a logged in user, I want to be able to create a message to the users in the channels.
-  * While on the create Message modal:
-    * I can type in a message for all users in the channel.
+* As a logged in user, I will be able to create a message to the users in the channels.
+  * While on the channels page and in the specified channel window:
+    * The user can type in a message in an input box for all the users to see in the channel.
 
 ### Viewing Messages
 
-* As a logged in user, I want to be able to view all messages in the channel.
-  * While in a channel after logging in:
-    * The user will be able to see a list of messages
-      * The user will be able to see the messages by clicking into a channel
+* As a logged in user, I will be able to view all messages in the channels that I joined.
+  * While on the channels page and in the specified channel window:
+    * The user will be able to see a chat window with the list of their messages and messages that other users sent in the channel.
 
 ### Updating Messages 
 
 * As a logged in user, I will be able to update my messages in the channels.
-  * While on the landing page:
-    * The owner of the channel will be able to see an edit icon next to the messages after clicking into the channel.
+  * While on the channels page and in the specified channel window:
+    * The user will be able to see an icon next to the messages they sent that has a drop down option of edit.
+      * The edit button will open a modal to edit the message.
 
 ### Deleting Messages
 
 * As a logged in user, I will be able to delete the message.
-  * While on the landing page:
-    * The owner of the channel will be able to see a delete icon next to the message after clicking into the channel. 
+  * While on the channels page and in the specified channel window:
+    * The user will be able to see an icon next to the messages they sent that has a drop down option of delete.
+      * The delete button will open a modal to confirm the deletion of the message  
 
 
 
