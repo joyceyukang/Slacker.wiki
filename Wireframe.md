@@ -1,6 +1,6 @@
 ## Style Choices
 
-* Font Family: "Helvetica Neue",Helvetica,"Segoe UI",Tahoma,Arial,sans-serif;
+* Font Family: "Helvetica Neue", Helvetica, "Segoe UI", Tahoma,Arial,sans-serif;
 * Buttons
   * Splash Page
     * B-Color: #400d40
