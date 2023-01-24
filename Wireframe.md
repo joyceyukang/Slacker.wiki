@@ -17,7 +17,7 @@
 
 ### Login/SignUp
 
-![loginSignup](https://github.com/joyceyukang/Capstone-Project/blob/main/images/IMG_signlogin.jpg?raw=true)
+![loginSignup](https://github.com/joyceyukang/Capstone-Project/blob/main/practice-for-week-19-python-project-skeleton/images/IMG_signlogin.jpg?raw=true)
 
 ### Main Page
 
