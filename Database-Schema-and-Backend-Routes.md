@@ -52,24 +52,28 @@
 
 * Deletes a channel
 
-## Direct Messages
+## Messages
 
-`GET /api/dms/`
+`GET /api/messages/`
 
-* Returns all the existing dms
+* Returns all the existing messages
 
-`GET /api/dms/:id`
+`GET /api/messages/:channel_id`
 
-* Returns a single dm
+* Returns messages associated to the channel id
 
-`POST /api/dms/`
+`GET /api/messages/:channel_id/:message_id`
 
-* Creates a new dm
+* Returns a single message associated to the channel id
 
-`PUT /api/dms/`
+`POST /api/message/:channel_id`
 
-* Edits a dm
+* Creates a new message
 
-`DELETE /api/dms/`
+`PUT /api/message/:channel_id`
 
-* Deletes a dm
+* Edits a message
+
+`DELETE /api/messages/:channel_id/:message_id`
+
+* Deletes a message
