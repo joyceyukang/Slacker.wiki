@@ -13,15 +13,15 @@
 
 ### Splash Page
 
-![splash](https://github.com/joyceyukang/Capstone-Project/blob/main/practice-for-week-19-python-project-skeleton/images/IMG_splash.jpg?raw=true)
+![splash](https://github.com/joyceyukang/Capstone-Project/blob/main/images/IMG_splash.jpg?raw=true)
 
 ### Login/SignUp
 
-![loginSignup](https://github.com/joyceyukang/Capstone-Project/blob/main/practice-for-week-19-python-project-skeleton/images/IMG_signlogin.jpg?raw=true)
+![loginSignup](https://github.com/joyceyukang/Capstone-Project/blob/main/images/IMG_signlogin.jpg?raw=true)
 
 ### Main Page
 
-![img](https://github.com/joyceyukang/Capstone-Project/blob/main/practice-for-week-19-python-project-skeleton/images/IMG_main.jpg?raw=true)
+![img](https://github.com/joyceyukang/Capstone-Project/blob/main/images/IMG_main.jpg?raw=true)
 
 ## Create/Edit Modals
-![modals](https://github.com/joyceyukang/Capstone-Project/blob/main/practice-for-week-19-python-project-skeleton/images/IMG_create.jpg?raw=true)
+![modals](https://github.com/joyceyukang/Capstone-Project/blob/main/images/IMG_create.jpg?raw=true)
