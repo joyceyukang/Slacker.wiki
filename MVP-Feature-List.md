@@ -16,22 +16,18 @@ Slacker, is a messaging platform for users to communicate with one another throu
 
 ### 3. Messages
 
-* Logged in users can create messages in the channels.
+* Logged in users can create messages to other users in the channels using a websocket.
 * Logged in users can edit or delete the messages they created.
-
-### 4. Socket.io Implementation
-
-* Web sockets will be used as a communication protocol which provides a channel between the server and the browser.
 
 ## Future Features
 
-### 5. Replies
+### 4. Replies
 
 * Logged in users in respective channels or direct messages can create a reply to a specific message.
 * Logged in users can edit or delete their replies.
 * Logged in users can view the replies in respective channels or direct messages
 
-### 6. Reactions
+### 5. Reactions
 
 * Logged in users in respective channels or direct messages can react to messages
 * Logged in user can edit or remove the reaction
@@ -39,10 +35,14 @@ Slacker, is a messaging platform for users to communicate with one another throu
 
 ## Bonus Features
 
-### 6. AWS Implementation
+### 6. Socket.io Implementation
 
-* Users will be able to send images and gifs.
+* Web sockets will be used as a communication protocol which provides a channel between the server and the browser.
 
 ### 7. Search
 
 * Logged in users can search for channel names or direct messages.
+
+### 8. AWS Implementation
+
+* Users will be able to send images and gifs.
