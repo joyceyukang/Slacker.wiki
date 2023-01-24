@@ -10,14 +10,16 @@ Slacker, is a messaging platform for users to communicate with one another throu
 
 ### 2. Channels
 
-* Logged in users can create channels for messaging multiple people.
+* Logged in users can create channels for messaging a single person or multiple people.
 * Logged in users can edit or delete channels that they have created.
-* Users who are in that channel can read all corresponding messages in that channel
+* Logged in users who are in that channel can see all the channels they have joined.
+* Logged in users can also browse public channels that they want to join.
 
 ### 3. Messages
 
 * Logged in users can create messages to other users in the channels using a websocket.
 * Logged in users can edit or delete the messages they created.
+* Logged in users can read all the messages in the channels that they joined.
 
 ## Future Features
 
