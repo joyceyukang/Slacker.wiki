@@ -21,4 +21,4 @@
 
 ### Main Page
 
-![img](https://github.com/joyceyukang/Capstone-Project/blob/main/images/IMG_main.jpg?raw=true)
+![img](https://github.com/joyceyukang/Capstone-Project/blob/main/practice-for-week-19-python-project-skeleton/images/IMG_main.jpg?raw=true)
