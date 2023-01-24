@@ -31,9 +31,10 @@
 
 ### Create Channels
 
-* As a logged in user, I want to be able to create Channels.
+* As a logged in user, I want to be able to create a Channel.
   * While on the create Channel modal:
     * I can customize the name of the channel and create it for others to join.
+    * I can message anyone else that joined that channel and they can respond to me.
 
 ### Viewing Channels
 
@@ -45,15 +46,44 @@
 
 ### Updating Channels
 
-* As a logged in user and as the owner of the channel, I will be able to update the name of the channel.
+* As a logged in user and as the owner of the channel, I will be able to update the name of the channel and my own messages.
   * While on the landing page:
-    * The owner of the channel will be able to see an edit icon next to the name after clicking on the channel.
+    * The user/owner of the channel will be able to see an edit icon next to the name after clicking into the channel and next to the messages they sent.
+
+* As a logged in user but not the owner, I will be able to update previously sent messages. 
 
 ### Deleting Channels
 
 * As a logged in user and as the owner of the channel, I will be able to delete the channel, along with all the messages in that channel.
   * While on the landing page:
-    * The owner of the channel will be able to see an edit icon next to the name after clicking on the channel. 
+    * The owner of the channel will be able to see a delete icon next to the name after clicking into the channel. 
+
+## Direct Messages
+
+### Create Direct Messages
+
+* As a logged in user, I want to be able to create a direct message between another user.
+  * While on the create Direct Message modal:
+    * I can type in the name of another user and create a direct message to them.
+
+### Viewing Direct Messages
+
+* As a logged in user, I want to be able to view all my direct messages with other users.
+  * While on the landing page after logging in:
+    * The user will be able to see a list of different users on the left
+      * The user will be able to see the messages by clicking on that user
+
+### Updating Direct Messages 
+
+* As a logged in user, I will be able to update my messages in the Direct Messages.
+  * While on the landing page:
+    * The owner of the channel will be able to see an edit icon next to the messages after clicking into the direct message.
+
+### Deleting Channels
+
+* As a logged in user, I will be able to delete the direct message.
+  * While on the landing page:
+    * The owner of the channel will be able to see a delete icon next to the title after clicking into the direct message. 
 
 
 
