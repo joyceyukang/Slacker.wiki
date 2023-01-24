@@ -58,32 +58,32 @@
   * While on the landing page:
     * The owner of the channel will be able to see a delete icon next to the name after clicking into the channel. 
 
-## Direct Messages
+## Messages
 
-### Create Direct Messages
+### Create Messages
 
-* As a logged in user, I want to be able to create a direct message between another user.
-  * While on the create Direct Message modal:
-    * I can type in the name of another user and create a direct message to them.
+* As a logged in user, I want to be able to create a message to the users in the channels.
+  * While on the create Message modal:
+    * I can type in a message for all users in the channel.
 
-### Viewing Direct Messages
+### Viewing Messages
 
-* As a logged in user, I want to be able to view all my direct messages with other users.
-  * While on the landing page after logging in:
-    * The user will be able to see a list of different users on the left
-      * The user will be able to see the messages by clicking on that user
+* As a logged in user, I want to be able to view all messages in the channel.
+  * While in a channel after logging in:
+    * The user will be able to see a list of messages
+      * The user will be able to see the messages by clicking into a channel
 
-### Updating Direct Messages 
+### Updating Messages 
 
-* As a logged in user, I will be able to update my messages in the Direct Messages.
+* As a logged in user, I will be able to update my messages in the channels.
   * While on the landing page:
-    * The owner of the channel will be able to see an edit icon next to the messages after clicking into the direct message.
+    * The owner of the channel will be able to see an edit icon next to the messages after clicking into the channel.
 
-### Deleting Channels
+### Deleting Messages
 
-* As a logged in user, I will be able to delete the direct message.
+* As a logged in user, I will be able to delete the message.
   * While on the landing page:
-    * The owner of the channel will be able to see a delete icon next to the title after clicking into the direct message. 
+    * The owner of the channel will be able to see a delete icon next to the message after clicking into the channel. 
 
 
 
