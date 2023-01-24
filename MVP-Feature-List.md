@@ -25,15 +25,15 @@ Slacker, is a messaging platform for users to communicate with one another throu
 
 ### 4. Replies
 
-* Logged in users in respective channels or direct messages can create a reply to a specific message.
+* Logged in users in respective channels can create a reply to a specific message.
 * Logged in users can edit or delete their replies.
-* Logged in users can view the replies in respective channels or direct messages
+* Logged in users can view the replies in respective channels.
 
 ### 5. Reactions
 
-* Logged in users in respective channels or direct messages can react to messages
-* Logged in user can edit or remove the reaction
-* Logged in user can view the reactions in respective channels or direct messages
+* Logged in users in respective channels can react to messages.
+* Logged in user can edit or remove the reaction.
+* Logged in user can view the reactions in respective channels.
 
 ## Bonus Features
 
