@@ -13,12 +13,12 @@
 
 ### Splash Page
 
-![splash](https://github.com/joyceyukang/Capstone-Project/blob/main/images/IMG_0794.PNG?raw=true)
+![splash](https://github.com/joyceyukang/Capstone-Project/blob/main/images/IMG_splash.jpg?raw=true)
 
 ### Login/SignUp
 
-![loginSignup](https://github.com/joyceyukang/Capstone-Project/blob/main/images/IMG_0795.PNG?raw=true)
+![loginSignup](https://github.com/joyceyukang/Capstone-Project/blob/main/images/IMG_signlogin.jpg?raw=true)
 
 ### Main Page
 
-![img](https://github.com/joyceyukang/Capstone-Project/blob/main/images/IMG_0796.PNG?raw=true)
+![img](https://github.com/joyceyukang/Capstone-Project/blob/main/images/IMG_main.jpg?raw=true)
