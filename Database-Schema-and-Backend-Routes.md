@@ -1,3 +1,3 @@
 # Database Schema
 
-![slack_schema](file:///Users/joycekang/Downloads/Untitled%20(1).png)
+![slack_schema](https://github.com/joyceyukang/Capstone-Project/blob/main/Untitled%20(1).png?raw=true)
