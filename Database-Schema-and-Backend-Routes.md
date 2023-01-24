@@ -1,6 +1,6 @@
 # Database Schema
 
-![slack_schema](https://github.com/joyceyukang/Capstone-Project/blob/main/images/Untitled%20(1).png?raw=true)
+![slack_schema](https://github.com/joyceyukang/Capstone-Project/blob/main/practice-for-week-19-python-project-skeleton/images/Untitled%20(1).png?raw=true)
 
 ## Users
 
