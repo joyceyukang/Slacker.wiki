@@ -13,7 +13,7 @@
 
 ### Splash Page
 
-![splash](https://github.com/joyceyukang/Capstone-Project/blob/main/images/IMG_splash.jpg?raw=true)
+![splash](https://github.com/joyceyukang/Capstone-Project/blob/main/practice-for-week-19-python-project-skeleton/images/IMG_splash.jpg?raw=true)
 
 ### Login/SignUp
 
