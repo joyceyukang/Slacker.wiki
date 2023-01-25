@@ -1,7 +1,7 @@
 # Redux Store Shape
 ```  
   session: {
-    users: {
+    user: {
      [userId]: {
        userData
      }
