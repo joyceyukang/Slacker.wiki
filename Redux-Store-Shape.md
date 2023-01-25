@@ -24,7 +24,9 @@
       }
     }
     singleChannel: {
-      channelData,
+      [channelId] : {
+        channelData
+      },
       Owner: {
         ownerData,
       },
