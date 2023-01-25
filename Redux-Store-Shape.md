@@ -18,20 +18,17 @@
         channelData,
       }
     },
-    userChannel: {
-      [channelId]: {
-        channelData
-      }
-    }
     singleChannel: {
-      [channelId] : {
-        channelData
-      },
+      channelData,
       Owner: {
         ownerData,
       },
+      Users: {
+        [userId]: {
+          userData
+        },
+      },
     },
-  },
 
   messages: {
     allMessages: {
