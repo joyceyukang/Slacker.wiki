@@ -4,14 +4,14 @@
     user: {
      [userId]: {
        userData
-     }
+     },
     user_joined_channels: {
      [channelId]: {
-       channelData
-     }
-   } 
-    
-  }
+      channelData
+    }
+   }  
+  },
+
   Channels: {
     allChannels: {
       [channelId]: {
